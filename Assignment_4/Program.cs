@@ -156,6 +156,15 @@ static void PrintBookInfo(string title, int pages = 300)
     Console.WriteLine($"Book title: {title}, Pages: {pages}");
 }
 
-PrintBookInfo("Clean Code");
-PrintBookInfo("The Pragmatic Programmer", 350);
+//PrintBookInfo("Clean Code");
+//PrintBookInfo("The Pragmatic Programmer", 350);
+
+#endregion
+
+#region Question 11
+//Q11. Using the PrintBookInfo method from the question above, call it by naming the
+//parameters, passing pages before title
+
+PrintBookInfo(pages: 400, title: "super gazar");
+
 #endregion
