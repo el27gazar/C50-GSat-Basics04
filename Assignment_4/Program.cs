@@ -63,14 +63,31 @@
 //; and print prices[0] afterward. What do you expect to
 //see, and why?
 
-static void ApplyDiscount(double[] prices)
+//static void ApplyDiscount(double[] prices)
+//{
+//    Console.WriteLine(prices[0]);
+//    prices[0] -= 5;
+//    Console.WriteLine(prices[0]);
+//}
+//double[] prices = { 25.5, 40.0 };
+//ApplyDiscount(prices);
+//// this change will affect the original variable in Main because arrays are reference types, so the method modifies the same array in memory.
+//Console.WriteLine(prices[0]);
+#endregion
+
+#region Question 7
+//Q7. Rewrite the method from question 5 as AddBonusPagesByRef(ref int pages) using ref.
+//Call it and print pages afterward. How is the result different from question 5?
+
+// ==> This change will affect the original variable in Main because pages is passed by reference using the ref keyword, so the method modifies the same variable in memory.
+static void AddBonusPagesByRef(ref int pages)
 {
-    Console.WriteLine(prices[0]);
-    prices[0] -= 5;
-    Console.WriteLine(prices[0]);
+    Console.WriteLine(pages);
+    pages += 50;
+    Console.WriteLine(pages);
 }
-double[] prices = { 25.5, 40.0 };
-ApplyDiscount(prices);
-// this change will affect the original variable in Main because arrays are reference types, so the method modifies the same array in memory.
-Console.WriteLine(prices[0]);
+int pages = 400;
+AddBonusPagesByRef(ref pages);
+AddBonusPagesByRef(ref pages);
+Console.WriteLine(pages);
 #endregion
