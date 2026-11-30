@@ -155,6 +155,7 @@ static void PrintBookInfo(string title, int pages = 300)
 {
     Console.WriteLine($"Book title: {title}, Pages: {pages}");
 }
-string bookTitle3 = "Clean Code";
-PrintBookInfo(bookTitle3);
+
+PrintBookInfo("Clean Code");
+PrintBookInfo("The Pragmatic Programmer", 350);
 #endregion
