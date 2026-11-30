@@ -80,14 +80,39 @@
 //Call it and print pages afterward. How is the result different from question 5?
 
 // ==> This change will affect the original variable in Main because pages is passed by reference using the ref keyword, so the method modifies the same variable in memory.
-static void AddBonusPagesByRef(ref int pages)
+//static void AddBonusPagesByRef(ref int pages)
+//{
+//    Console.WriteLine(pages);
+//    pages += 50;
+//    Console.WriteLine(pages);
+//}
+//int pages = 400;
+//AddBonusPagesByRef(ref pages);
+//AddBonusPagesByRef(ref pages);
+//Console.WriteLine(pages);
+
+#endregion
+
+#region Question 8
+
+//Q8.Write a method ReplaceArray(ref double[] prices) that replaces prices entirely with a
+//new array { 10.0, 12.5, 15.0 }.Call it with your prices array and print prices.Length
+//afterward.
+
+static void ReplaceArray(ref double[] prices)
 {
-    Console.WriteLine(pages);
-    pages += 50;
-    Console.WriteLine(pages);
+    prices = new double[] { 10.0, 12.5, 15.0 };
 }
-int pages = 400;
-AddBonusPagesByRef(ref pages);
-AddBonusPagesByRef(ref pages);
-Console.WriteLine(pages);
+
+double[] prices = { 25.5, 40.0, 33.75 };
+ReplaceArray(ref prices);
+
+for (int i = 0; i < prices.Length; i++)
+{
+    Console.Write(prices[i] + " ");
+}
+Console.WriteLine();
+Console.WriteLine(prices.Length);
+
+
 #endregion
