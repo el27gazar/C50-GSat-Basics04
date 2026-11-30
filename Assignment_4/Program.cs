@@ -33,9 +33,25 @@
 #region Question 4
 //Q4. Write a method PrintBookTitle(string title) that prints "Book title: " + title. Call it with
 //"Clean Code".
-static void PrintBookTitle(string title)
+//static void PrintBookTitle(string title)
+//{
+//    Console.WriteLine("Book title: " + title);
+//}
+//PrintBookTitle("Clean Code");
+#endregion
+
+#region Question 5
+//Q5. Write a method AddBonusPages(int pages) that adds 50 to pages. Call it with a variable
+//int pages = 400; and print pages afterward. What do you expect to see, and why?
+
+// ==> This change will not affect the original variable in Main because pages is passed by value.
+static void AddBonusPages(int pages)
 {
-    Console.WriteLine("Book title: " + title);
+    pages += 50;
+    Console.WriteLine(pages);
+    
 }
-PrintBookTitle("Clean Code");
+int pages = 400;
+AddBonusPages(pages);
+Console.WriteLine(pages);
 #endregion
